@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* navegador */
+.header {
+    background: #4c1c35;
+    padding: 15px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav a {
+    color: #ffe8f0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.nav a.active {
+    color: #ff9dd5;
+}
+
+/* parallax css del incio */
+.parallax-css {
+    height: 70vh;
+    background-image: url("../img/floresport.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-shadow: 0 0 10px black;
+    font-size: 2rem;
+}
+
+/* grid del indice */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.box {
+    background: #ff9dd5;
+    padding: 30px;
+    color: #4c1c35;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* parallax de acerca */
+.js-parallax-container {
+    position: relative;
+    height: 70vh;
+    overflow: hidden;
+}
+
+.js-parallax {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 140%;
+    object-fit: cover;
+}
+
+.parallax-content {
+    z-index: 2;
+    position: relative;
+    text-align: center;
+    color: white;
+    text-shadow: 0 0 8px black;
+    padding-top: 25vh;
+}
+
+/* grid */
+.flowers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+.flower-card {
+    background: #ffe8f0;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #4c1c35;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.flower-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* contacto */
+.contact-grid {
+    display: grid;
+    place-items: center;
+    padding: 40px;
+}
+
+form {
+    display: grid;
+    width: 350px;
+    gap: 15px;
+}
+
+button {
+    padding: 12px;
+    background: #4c1c35;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #351022;
+}
+
+.footer {
+    background: #4c1c35;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.flor {
+  position: absolute;
+  top: -50px;
+  font-size: 30px;
+  animation: caer 5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes caer {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
